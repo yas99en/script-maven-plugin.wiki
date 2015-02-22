@@ -9,4 +9,13 @@
 * Apache Maven
  - mavenでossrhを利用するときの設定方法など
  - http://central.sonatype.org/pages/apache-maven.html
+* Releasing the Deployment
+ - staging repositoryの使い方など
+ - http://central.sonatype.org/pages/releasing-the-deployment.html
+* Working with PGP Signatures
+ - gpgの使い方など
+ - http://central.sonatype.org/pages/working-with-pgp-signatures.html
+* Requirements
+ - pom.xmlやartifactなどに対する要求事項
+ - http://central.sonatype.org/pages/requirements.html
 
