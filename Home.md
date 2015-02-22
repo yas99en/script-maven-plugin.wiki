@@ -18,4 +18,7 @@
 * Requirements
  - pom.xmlやartifactなどに対する要求事項
  - http://central.sonatype.org/pages/requirements.html
+* Choosing your Coordinates
+ - groupIdの付け方
+ - http://central.sonatype.org/pages/choosing-your-coordinates.html
 
