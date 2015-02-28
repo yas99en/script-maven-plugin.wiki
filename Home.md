@@ -38,10 +38,12 @@
  - https://oss.sonatype.org/
 * Release Repository
  - https://oss.sonatype.org/content/repositories/releases/
-* script-maven-repository release
+* script-maven-plugin release
  - https://oss.sonatype.org/content/repositories/releases/io/github/yas99en/script-maven-plugin/
 * Snapshot Repository
  - https://oss.sonatype.org/content/repositories/snapshots/
+* script-maven-plugin snapshot
+ - https://oss.sonatype.org/content/repositories/snapshots/io/github/yas99en/script-maven-plugin/
 
 ## 参考ページ
 
