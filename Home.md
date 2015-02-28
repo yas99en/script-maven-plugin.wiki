@@ -32,7 +32,7 @@
 
 * JIRA
  - https://issues.sonatype.org/
-* script-maven-repository
+* script-maven-plugin issue
  - https://issues.sonatype.org/browse/OSSRH-13990
 * Nexus
  - https://oss.sonatype.org/
@@ -53,5 +53,4 @@
  - https://sites.google.com/site/yasuda/maven/appendex-mavensentoraruripojitorini-gong-kaisuru
 * Javaのライブラリを作成してからMavenセントラルリポジトリに登録するまで
  - http://den2sn.hatenablog.com/entry/2013/08/06/233551
-* Meven 自作のライブラリを Maven Central Repository で公開する
- - http://hondou.homedns.org/pukiwiki/pukiwiki.php?Meven%20%BC%AB%BA%EE%A4%CE%A5%E9%A5%A4%A5%D6%A5%E9%A5%EA%A4%F2%20Maven%20Central%20Repository%20%A4%C7%B8%F8%B3%AB%A4%B9%A4%EB
+
