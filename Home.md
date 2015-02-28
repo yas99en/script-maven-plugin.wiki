@@ -36,6 +36,10 @@
  - https://issues.sonatype.org/browse/OSSRH-13990
 * Nexus
  - https://oss.sonatype.org/
+* Release Repository
+ - https://oss.sonatype.org/content/repositories/releases/
+* Snapshot Repository
+ - https://oss.sonatype.org/content/repositories/snapshots/
 
 ## 参考ページ
 
