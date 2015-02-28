@@ -1,5 +1,7 @@
 # Maven central repositoryへのアップロード
 
+## 公式ガイドライン
+
 * Guide to uploading artifacts to the Central Repository
  - 全体のアウトライン
  - http://maven.apache.org/guides/mini/guide-central-repository-upload.html
@@ -26,5 +28,22 @@
  - staging repositoryの使い方など
  - http://central.sonatype.org/pages/releasing-the-deployment.html
 
+## OSSRH
 
+* JIRA
+ - https://issues.sonatype.org/
+* script-maven-repository
+ - https://issues.sonatype.org/browse/OSSRH-13990
+* Nexus
+ - https://oss.sonatype.org/
 
+## 参考ページ
+
+* 【最新版】Maven Central Repository へのライブラリ登録方法 #maven
+ - http://samuraism.jp/diary/2012/05/03/1336047480000.html
+* appendix. mavenセントラルリポジトリに公開する
+ - https://sites.google.com/site/yasuda/maven/appendex-mavensentoraruripojitorini-gong-kaisuru
+* Javaのライブラリを作成してからMavenセントラルリポジトリに登録するまで
+ - http://den2sn.hatenablog.com/entry/2013/08/06/233551
+* Meven 自作のライブラリを Maven Central Repository で公開する
+ - http://hondou.homedns.org/pukiwiki/pukiwiki.php?Meven%20%BC%AB%BA%EE%A4%CE%A5%E9%A5%A4%A5%D6%A5%E9%A5%EA%A4%F2%20Maven%20Central%20Repository%20%A4%C7%B8%F8%B3%AB%A4%B9%A4%EB
