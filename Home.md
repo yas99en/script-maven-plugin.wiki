@@ -46,6 +46,8 @@
  - https://oss.sonatype.org/content/repositories/snapshots/
 * script-maven-plugin snapshot
  - https://oss.sonatype.org/content/repositories/snapshots/io/github/yas99en/script-maven-plugin/
+* maven central repository
+ - https://repo.maven.apache.org/maven2/io/github/yas99en/script-maven-plugin/
 
 ## 参考ページ
 
