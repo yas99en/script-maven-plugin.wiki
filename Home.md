@@ -19,7 +19,7 @@
  - http://central.sonatype.org/pages/working-with-pgp-signatures.html
 * OSSRH Guide
  - OSSRH(OSS Repository Hosting)のガイド。アウトライン。
- - mavenのcentralリポジトリは複数あるが、普通はここを利用することになる
+ - mavenのcentralリポジトリは複数あって互いにミラーリングされているが、普通はここを利用することになる
  - http://central.sonatype.org/pages/ossrh-guide.html
 * Apache Maven
  - mavenでossrhを利用するときの設定方法など
