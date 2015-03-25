@@ -31,10 +31,12 @@
 ## OSSRH(OSS Repository Hosting)
 
 * JIRA
+ - 最初の登録のときにだけJIRAを使う
  - https://issues.sonatype.org/
 * script-maven-plugin issue
  - https://issues.sonatype.org/browse/OSSRH-13990
 * Nexus
+ - OSSRHにjarアップロードしたあとに、実際にリポジトリに公開するのに使う
  - https://oss.sonatype.org/
 * Release Repository
  - https://oss.sonatype.org/content/repositories/releases/
